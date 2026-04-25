@@ -151,6 +151,6 @@ public sealed class RequestOutputCache<TRequest, TResponse>
             }
         }
 
-        return Result.Ok();
+        return Result.Ok(); 
     }
 }
